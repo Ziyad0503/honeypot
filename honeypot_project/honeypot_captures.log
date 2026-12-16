@@ -1,0 +1,15 @@
+[2026-12-16 07:54:11] [*] Honeypot started and listening on port 22222
+[2026-12-16 07:54:33] [*] New connection from 127.0.0.1:58140
+[2026-12-16 07:54:36] [+] Username captured from 127.0.0.1: admin
+[2026-12-16 07:54:40] [+] Password captured from 127.0.0.1: password123
+[2026-12-16 11:19:13] [*] Honeypot started and listening on port 22222
+[2026-12-16 11:19:50] [*] New connection from 127.0.0.1:56420
+[2026-12-16 11:19:54] [+] Username captured from 127.0.0.1: ziyad
+[2026-12-16 11:19:56] [+] Password captured from 127.0.0.1: Zahu
+[2026-12-16 11:20:39] [*] Honeypot started and listening on port 22222
+[2026-12-16 11:21:01] [*] New connection from 127.0.0.1:59276
+[2026-12-16 11:21:03] [+] Username captured from 127.0.0.1: zahi
+[2026-12-16 11:21:08] [+] Password captured from 127.0.0.1: Zahiiijeipnpjnvpojn
+[2026-12-16 11:30:26] [*] New connection from 127.0.0.1:54616
+[2026-12-16 11:30:40] [+] Username captured from 127.0.0.1: Samsung
+[2026-12-16 11:30:43] [+] Password captured from 127.0.0.1: APPLE
